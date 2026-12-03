@@ -188,11 +188,11 @@ nav a {
     font-weight: 600;
 }
 h1 + p {
-    font-size: 2em; 
+    font-size: 1.5em; 
     margin-bottom: 1em;
 }
 h1 {
-    font-size: 7em;
+    font-size: 5em;
 }
 .icon-br {
     display: none;
