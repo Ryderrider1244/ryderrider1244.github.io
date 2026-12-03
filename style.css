@@ -189,7 +189,6 @@ nav a {
 }
 h1 + p {
     font-size: 1.5em; 
-    margin-bottom: 1em;
 }
 h1 {
     font-size: 5em;
@@ -225,7 +224,7 @@ h1 {
     flex: 1 1 240px;
 }
 .card-icon {
-    font-size: 35px;
+    font-size: 30px;
     padding-right: .75em;    
 }
 .card-text {
@@ -233,11 +232,11 @@ h1 {
     flex-direction: column;
 }
 .card-head {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 600;
 }
 .card-subhead {
-    font-size: 15px;
+    font-size: 12px;
     font-weight: 400;
     padding-bottom: .5em;
 }
@@ -268,6 +267,12 @@ iframe {
     height: 300px;
     margin-top: 2em;
 
+}
+
+iframe#vr{
+    width: 700px;
+    height: 350px;
+    margin: 1em;
 }
 
 .inline-cta {
