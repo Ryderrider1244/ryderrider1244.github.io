@@ -1,12 +1,16 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="zh-Hant">
 <head>
-    <title>SSSH SMP</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSSH SMP</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+          integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+          crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
-<body> 
+<body>
     <div class="off-screen-menu">
         <ul>
             <li><a href="#">主頁</a></li>
@@ -16,6 +20,7 @@
             <li><a href="#">關於我</a></li>
         </ul>
     </div>
+
     <header class="navbar">
         <div class="container">
             <nav>
@@ -24,30 +29,32 @@
                 <ul class="nav-links">
                     <li><a href="#">主頁</a></li>
                     <li class="process-nav">
-                        <a>模型展示<i class="fa-solid fa-sort-down"></i></a>
+                        <a>模型展示 <i class="fa-solid fa-sort-down"></i></a>
                         <ul class="process-nav-drop">
                             <li><a href="#about-cartoon-mask">卡通貓面具</a></li>
                             <li><a href="#about-halfmask">半臉面具</a></li>
                             <li><a href="#about-minimask">迷你貓面具</a></li>
                         </ul>
                     </li>
-                     <li><a href="#h3">製作過程</a></li>
+                    <li><a href="#h3">製作過程</a></li>
                     <li><a href="#">參考資料</a></li>
                     <li><a href="#">關於我</a></li>
                 </ul>
-                <div class="nav-right">
-                </div>
+                <div class="nav-right"></div>
             </nav>
         </div>
     </header>
+
     <section class="hero">
         <div class="container">
             <div class="hero-con">
                 <div class="icon">
-                    <h1><ruby><span class="green">聖馬可</span><br class="icon-br"><ruby>廣場</h1>
+                    <h1><span class="green">聖馬可</span><br class="icon-br">廣場</h1>
                     <p><strong>威尼斯嘉年華會</strong></p>
                 </div>
+
                 <iframe id="vr" src="../vr/home/index.html" title="vr"></iframe>
+
                 <div class="infocards">
                     <div class="infocard" id="san-wiki">
                         <span class="card-icon"><i class="fa-brands fa-wikipedia-w"></i></span>
@@ -59,14 +66,15 @@
                     <div class="infocard" id="mask-wiki">
                         <span class="card-icon"><i class="fa-brands fa-wikipedia-w"></i></span>
                         <div class="card-text">
-                            <span class="card-subhead">Wiki</span>  
+                            <span class="card-subhead">Wiki</span>
                             <span class="card-head">威尼斯嘉年華會</span>
                         </div>
                     </div>
-                    <a href="https://maps.app.goo.gl/ep7ajBZYJZ36185U6" target="_blank" class="infocard" id="map">
+                    <a href="https://maps.app.goo.gl/ep7ajBZYJZ36185U6" target="_blank" rel="noopener"
+                       class="infocard" id="map">
                         <span class="card-icon"><i class="fa-solid fa-location-dot"></i></span>
                         <div class="card-text">
-                            <span class="card-subhead">Google Maps</span>  
+                            <span class="card-subhead">Google Maps</span>
                             <span class="card-head">造訪</span>
                         </div>
                     </a>
@@ -82,80 +90,144 @@
                 <iframe src="embed/cartoonmask/index.html" title="cartoonmask"></iframe>
                 <div class="content-con">
                     <div class="text-con">
-                    <p style="margin-bottom: 1em; font-size: 2em;"><strong>卡通貓面具</strong></p>
-                    <p style="font-size: 1.25em;">這是我找到的類似我自己的迷你貓面具的卡通版本</p>
-                    <p>模型使用<a class="inline-cta" href="https://monstermash.zone/">Monster Mash</a>製作</p>
+                        <p class="feature-title">卡通貓面具</p>
+                        <p class="feature-description">這是我找到的類似我自己的迷你貓面具的卡通版本</p>
+                        <p>模型使用<a class="inline-cta" href="https://monstermash.zone/">Monster Mash</a>製作</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-        <section class="info" id="about-halfmask">
+
+    <section class="info" id="about-halfmask">
         <div class="container">
             <div class="info-con">
                 <iframe src="embed/halfmask/index.html" title="halfmask"></iframe>
                 <div class="content-con">
                     <div class="text-con">
-                    <p style="margin-bottom: 1em; font-size: 2em;"><strong>半臉面具</strong></p>
-                    <p style="font-size: 1.25em;">這個面具比較貼近威尼斯狂歡節的真實風格</p>
-                    <p>模型下載自<a class="inline-cta" href="https://sketchfab.com/3d-models/masquerade-cat-mask-3-fb9592c8f77f40e298f378a7aba86f3c">Sketchfab</a></p>
+                        <p class="feature-title">半臉面具</p>
+                        <p class="feature-description">這個面具比較貼近威尼斯狂歡節的真實風格</p>
+                        <p>模型下載自<a class="inline-cta" href="https://sketchfab.com/3d-models/masquerade-cat-mask-3-fb9592c8f77f40e298f378a7aba86f3c">Sketchfab</a></p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-        <section class="info" id="about-minimask">
+
+    <section class="info" id="about-minimask">
         <div class="container">
-            
             <div class="info-con">
                 <iframe src="embed/minimask/index.html" title="minimask"></iframe>
                 <div class="content-con">
                     <div class="text-con">
-                    <p style="margin-bottom: 1em; font-size: 2em;"><strong>迷你貓面具</strong></p>
-                    <p style="font-size: 1.25em;">這是去威尼斯時買的的米你貓面具，小巧可愛</p>
-                    <p>模型使用<a class="inline-cta" href="https://poly.cam/">Polycam</a>製作</p>
+                        <p class="feature-title">迷你貓面具</p>
+                        <p class="feature-description">這是去威尼斯時買的迷你貓面具，小巧可愛</p>
+                        <p>模型使用<a class="inline-cta" href="https://poly.cam/">Polycam</a>製作</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-        <section class="pictures">
-        <img src="images/cartoonmask.png">
-        <img src="images/halfmask.png">
-        <img src="images/minimask.png">
+    <section class="pictures">
+        <img src="images/cartoonmask.png" alt="卡通貓面具">
+        <img src="images/halfmask.png" alt="半臉面具">
+        <img src="images/minimask.png" alt="迷你貓面具">
     </section>
 
+    <!-- STEP 01 -->
     <section class="process" id="h3">
         <div class="container">
             <h3>製作過程</h3>
+            <h3>一、3D建模</h3>
             <div class="process-con">
                 <div class="content-con">
                     <div class="text-con">
-                    <p style="margin-bottom: 1em; font-size: 2em;"><strong>01</strong><br>
-                    描圖建模</p>
-                    <p style="font-size: 1.25em;">使用<a href="https://monstermash.zone/" class="inline-cta">Monster Mash</a>使模型變三維並加入動畫Key</p>
+                        <p class="step-title"><strong>01</strong><br>描圖建模</p>
+                        <p class="step-description">使用<a href="https://monstermash.zone/" class="inline-cta">Monster Mash</a>使模型變三維並加入動畫Key</p>
                     </div>
                 </div>
-            <div style="border-left: 2px solid; color: var(--text-color); height: 175px;"></div>
-            <img src="images/cartoon-mask_mm.png">
+                <div class="process-divider"></div>
+                <img src="images/cartoon-mask_mm.png" alt="描圖建模的模型">
             </div>
         </div>
     </section>
 
-    <section class="process" style="background-color: rgba(100, 100, 100, 0.25);">
+    <!-- STEP 02 -->
+    <section class="process process-alt">
+        <div class="container">
+            <div class="process-con">
+                <img src="images/halfmask.png" alt="拍照建模的面具">
+                <div class="process-divider"></div>
+                <div class="content-con">
+                    <div class="text-con">
+                        <p class="step-title"><strong>02</strong><br>拍照建模</p>
+                        <p class="step-description">將60多張照片放入<a href="https://poly.cam/" class="inline-cta">Polycam</a>讓它自動產生模型</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP 03 -->
+    <section class="process">
         <div class="container">
             <div class="process-con">
                 <div class="content-con">
-                    <img src="images/halfmask.png">
-                    <div style="border-left: 2px solid; color: var(--text-color); height: 175px;"></div>
                     <div class="text-con">
-                    <p style="margin-bottom: 1em; font-size: 2em;"><strong>02</strong><br>
-                    拍照建模</p>
-                    <p style="font-size: 1.25em;">將60多張照片放入<a href="https://poly.cam/" class="inline-cta">Polycam</a>讓它自動產生模型</p>
+                        <p class="step-title"><strong>03</strong><br>免費模型庫下載</p>
+                        <p class="step-description">從<a href="https://sketchfab.com/" class="inline-cta">Sketchfab</a>等網站下載模型</p>
                     </div>
                 </div>
-                
+                <div class="process-divider"></div>
+                <img src="images/minimask.png" alt="下載的迷你貓面具模型">
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP 04 -->
+    <section class="process process-alt">
+        <div class="container">
+            <div class="process-con">
+                <img src="images/halfmask.png" alt="模型優化">
+                <div class="process-divider"></div>
+                <div class="content-con">
+                    <div class="text-con">
+                        <p class="step-title"><strong>04</strong><br>模型優化</p>
+                        <p class="step-description">使用 Babylon.js Sandbox 修正模型的大小、面向與轉向</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <h3>二、製作擴增實境</h3>
+            <div class="process-con">
+                <div class="content-con">
+                    <div class="text-con">
+                        <p class="step-title"><strong>01</strong><br>編輯AR</p>
+                        <p class="step-description">使用 <a href="https://modelviewer.dev/" class="inline-cta">Model Viewer</a> 新增Hotspot、使模型能自動旋轉</p>
+                    </div>
+                </div>
+                <div class="process-divider"></div>
+                <img src="images/minimask.png" alt="下載的迷你貓面具模型">
+            </div>
+        </div>
+    </section>
+
+     <section class="process process-alt">
+        <div class="container">
+            <div class="process-con">
+                <img src="images/halfmask.png" alt="模型優化">
+                <div class="process-divider"></div>
+                <div class="content-con">
+                    <div class="text-con">
+                        <p class="step-title"><strong>02</strong><br>上傳取得網址及測試AR</p>
+                        <p class="step-description">用Github Pages來看模型在網站上的樣態</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -165,37 +237,21 @@
             <div class="process-con">
                 <div class="content-con">
                     <div class="text-con">
-                    <p style="margin-bottom: 1em; font-size: 2em;"><strong>03</strong><br>
-                    免費模型庫下載</p>
-                    <p style="font-size: 1.25em;">從<a href="https://sketchfab.com/" class="inline-cta">Sketchfab</a>等網站下載模型</p>
+                        <p class="step-title"><strong>03</strong><br>嵌入網頁</p>
+                        <p class="step-description">將模型的HTML內嵌到網站中</p>
                     </div>
                 </div>
-                <div style="border-left: 2px solid; color: var(--text-color); height: 175px;"></div>
-            <img src="images/minimask.png">
+                <div class="process-divider"></div>
+                <img src="images/minimask.png" alt="下載的迷你貓面具模型">
             </div>
         </div>
     </section>
 
-    <section class="process" style="background-color: rgba(100, 100, 100, 0.25);">
-        <div class="container">
-            <div class="process-con">
-                <div class="content-con">
-                    <img src="images/halfmask.png">
-                    <div style="border-left: 2px solid; color: var(--text-color); height: 175px;"></div>
-                    <div class="text-con">
-                    <p style="margin-bottom: 1em; font-size: 2em;"><strong>04</strong><br>
-                    模型優化</p>
-                    <p style="font-size: 1.25em;">使用 Babylon.js Sandbox 修正模型的大小 面向與轉向</p>
-                    </div>
-                </div> 
-            </div>
-        </div>
-    </section>
+    
 
     <script src="script.js"></script>
 </body>
 </html>
-
 
 
 

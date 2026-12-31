@@ -2,7 +2,7 @@ var APP_DATA = {
   "scenes": [
     {
       "id": "0-squareview1",
-      "name": "squareview1",
+      "name": "聖馬可廣場",
       "levels": [
         {
           "tileSize": 256,
@@ -43,7 +43,7 @@ var APP_DATA = {
   "settings": {
     "mouseViewMode": "drag",
     "autorotateEnabled": false,
-    "fullscreenButton": false,
+    "fullscreenButton": true,
     "viewControlButtons": false
   }
 };
